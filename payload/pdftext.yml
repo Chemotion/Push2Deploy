@@ -1,0 +1,3 @@
+shared:
+  :url: 'https://pdftext.chemserv.scc.kit.edu'
+  :timeout: 30
