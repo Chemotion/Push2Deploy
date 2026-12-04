@@ -1,12 +1,12 @@
 services:
   msconvert-402:
-    image: ptrxyz/chemotion:msconvert-4.0.1
+    image: complat/chemotion:msconvert-4.0.1
     volumes:
       - ${STORAGE}/shared/spectra/402:/shared:rw
     networks:
       - spectra-internal-402
   spectra-402:
-    image: ptrxyz/chemotion:spectra-4.0.1
+    image: complat/chemotion:spectra-4.0.1
     volumes:
       - ${STORAGE}/shared/spectra/402:/shared:rw
     networks:
