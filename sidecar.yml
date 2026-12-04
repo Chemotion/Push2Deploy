@@ -1,17 +1,12 @@
 services:
-  sidecar-312:
+  sidecar-402:
     image: ptrxyz/chemotion:ketchersvc-sc-1.10.5
-    hostname: ketchersidecar312
+    hostname: ketchersidecar402
     networks:
       - ketcher-for-sidecar
-  sidecar-300:
+  sidecar-315:
     image: ptrxyz/chemotion:ketchersvc-sc-1.10.5
-    hostname: ketchersidecar300
-    networks:
-      - ketcher-for-sidecar
-  sidecar-220:
-    image: ptrxyz/chemotion:ketchersvc-sc-1.10.5
-    hostname: ketchersidecar220
+    hostname: ketchersidecar315
     networks:
       - ketcher-for-sidecar
 networks:

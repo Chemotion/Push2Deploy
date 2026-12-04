@@ -1,20 +1,14 @@
 services:
-  ketchersvc-312:
+  ketchersvc-402:
+    image: complat/chemotion:ketchersvc-4.0.1
+    environment:
+      - CONFIG_KETCHER_URL=http://ketchersidecar402
+    networks:
+      - ketcher-for-sidecar
+  ketchersvc-315:
     image: ptrxyz/chemotion:ketchersvc-3.1.2
     environment:
-      - CONFIG_KETCHER_URL=http://ketchersidecar312
-    networks:
-      - ketcher-for-sidecar
-  ketchersvc-300:
-    image: ptrxyz/chemotion:ketchersvc-3.0.0
-    environment:
-      - CONFIG_KETCHER_URL=http://ketchersidecar300
-    networks:
-      - ketcher-for-sidecar
-  ketchersvc-220:
-    image: ptrxyz/chemotion:ketchersvc-2.2.0
-    environment:
-      - CONFIG_KETCHER_URL=http://ketchersidecar220
+      - CONFIG_KETCHER_URL=http://ketchersidecar315
     networks:
       - ketcher-for-sidecar
 networks:
