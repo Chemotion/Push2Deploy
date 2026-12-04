@@ -1,25 +1,17 @@
 services:
-  converter-312:
+  converter-402:
+    image: complat/chemotion:converter-4.0.1
+    environment:
+      - HTPASSWD_PATH=/passwd/production.htpasswd
+    volumes:
+      - ${STORAGE}/converter/402/profiles:/srv/chemotion/profiles
+      - ${STORAGE}/converter/402/datasets:/srv/chemotion/datasets
+      - ${STORAGE}/converter/passwords:/passwd 
+  converter-315:
     image: ptrxyz/chemotion:converter-3.1.2
     environment:
       - HTPASSWD_PATH=/passwd/production.htpasswd
     volumes:
-      - ${STORAGE}/converter/312/profiles:/srv/chemotion/profiles
-      - ${STORAGE}/converter/312/datasets:/srv/chemotion/datasets
+      - ${STORAGE}/converter/315/profiles:/srv/chemotion/profiles
+      - ${STORAGE}/converter/315/datasets:/srv/chemotion/datasets
       - ${STORAGE}/converter/passwords:/passwd
-  converter-300:
-    image: ptrxyz/chemotion:converter-3.0.0
-    environment:
-      - HTPASSWD_PATH=/passwd/production.htpasswd
-    volumes:
-      - ${STORAGE}/converter/300/profiles:/srv/chemotion/profiles
-      - ${STORAGE}/converter/300/datasets:/srv/chemotion/datasets
-      - ${STORAGE}/converter/passwords:/passwd 
-  converter-220:
-    image: ptrxyz/chemotion:converter-2.2.0
-    environment:
-      - HTPASSWD_PATH=/passwd/production.htpasswd
-    volumes:
-      - ${STORAGE}/converter/220/profiles:/srv/chemotion/profiles
-      - ${STORAGE}/converter/220/datasets:/srv/chemotion/datasets
-      - ${STORAGE}/converter/passwords:/passwd 
