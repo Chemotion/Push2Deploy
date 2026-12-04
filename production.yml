@@ -1,3 +1,4 @@
+services:
   pdftext-402:
     image: complat/chemotion:pdftext-4.0.1
     restart: unless-stopped
